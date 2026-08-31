@@ -24,8 +24,8 @@ Enterprise sales analytics architecture using Microsoft Fabric, Power BI, T-SQL,
 #### [CRM Adoption Analytics](https://github.com/MT-Headed/CRM_Adoption_Analytics)
 A small, fully self-contained data warehouse + SQL case study modeling CRM adoption as a behavioral funnel — eligibility, coverage, regularity, and composition — rather than raw login counts, built on a star schema with SQL (portable across SQLite/Postgres/DuckDB/SQL Server), synthetic Python-generated data, and DAX measures mirroring the SQL logic.
 
-####[Introduction to SQL for Excel Power Users](https://github.com/MT-Headed/Introduction_to_SQL_for_Excel_Power_Users)
-A live 2-hour Excel-to-SQL bootcamp turned into a self-contained teaching repo: a deterministic, referentially-consistent synthetic SQLite database, six graded exercise sets with worked solutions covering SELECT/WHERE/JOIN/COALESCE fundamentals, and a 16-test unit test suite that proves — rather than just describes — classic JOIN failure modes (Cartesian products, the LEFT JOIN/WHERE-clause trap, and a join-on-name key collision bug), with every non-obvious SQL-engine claim backed by a linked primary source.
+**###[Introduction to SQL for Excel Power Users](https://github.com/MT-Headed/Introduction_to_SQL_for_Excel_Power_Users)
+A live 2-hour Excel-to-SQL bootcamp turned into a self-contained teaching repo: a deterministic, referentially-consistent synthetic SQLite database, six graded exercise sets with worked solutions covering SELECT/WHERE/JOIN/COALESCE fundamentals, and a 16-test unit test suite that proves — rather than just describes — classic JOIN failure modes (Cartesian products, the LEFT JOIN/WHERE-clause trap, and a join-on-name key collision bug), with every non-obvious SQL-engine claim backed by a linked primary source.**
 
 ### Additional Projects In Development
 - CRM Adoption Analytics
