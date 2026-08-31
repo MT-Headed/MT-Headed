@@ -21,6 +21,9 @@ I build analytical systems that turn complex operational data into decision-read
 #### [Sales Productivity & Rep Segmentation Analytics](https://github.com/MT-Headed/sales-productivity-analytics)
 Enterprise sales analytics architecture using Microsoft Fabric, Power BI, T-SQL, DAX, multi-grain fact structures, dense time-series scaffolding, and precomputed rolling metrics.
 
+#### [CRM Adoption Analytics](https://github.com/MT-Headed/CRM_Adoption_Analytics)
+A small, fully self-contained data warehouse + SQL case study modeling CRM adoption as a behavioral funnel — eligibility, coverage, regularity, and composition — rather than raw login counts, built on a star schema with SQL (portable across SQLite/Postgres/DuckDB/SQL Server), synthetic Python-generated data, and DAX measures mirroring the SQL logic.
+
 ### Additional Projects In Development
 - CRM Adoption Analytics
 - Financial Reporting Modernization
